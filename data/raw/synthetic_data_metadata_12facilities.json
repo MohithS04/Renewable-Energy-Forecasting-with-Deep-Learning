@@ -1,0 +1,22 @@
+{
+  "num_facilities": 12,
+  "start_date": "2022-01-01",
+  "end_date": "2023-12-31",
+  "frequency": "15min",
+  "total_samples": 839820,
+  "facilities": [
+    "FACILITY_01",
+    "FACILITY_02",
+    "FACILITY_03",
+    "FACILITY_04",
+    "FACILITY_05",
+    "FACILITY_06",
+    "FACILITY_07",
+    "FACILITY_08",
+    "FACILITY_09",
+    "FACILITY_10",
+    "FACILITY_11",
+    "FACILITY_12"
+  ],
+  "generated_at": "2026-02-03T19:21:25.888822"
+}
